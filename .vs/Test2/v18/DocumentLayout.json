@@ -246,6 +246,10 @@
             },
             {
               "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
               "Name": "ST:470202740:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
             },
             {
@@ -368,7 +372,7 @@
         },
         {
           "DockedWidth": 151,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -391,6 +395,10 @@
               "Name": "ST:0:0:{131369f2-062d-44a2-8671-91ff31efb4f4}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "test.txt",
@@ -398,15 +406,11 @@
               "RelativeDocumentMoniker": "test.txt",
               "ToolTip": "C:\\Users\\werne\\source\\repos\\wernerhain\\Test2\\test.txt",
               "RelativeToolTip": "test.txt",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
               "WhenOpened": "2026-12-22T05:17:23.047Z",
               "EditorCaption": "",
               "OwnerCaption": "%3"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
             },
             {
               "$type": "Bookmark",
